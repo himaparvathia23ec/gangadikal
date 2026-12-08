@@ -13,6 +13,7 @@
   <body>
     <a class="skip-link" href="#story">Skip to trip journal</a>
     <main id="story">
+      <section class="journal-page" id="page-1" aria-label="Page 1 of 2" tabindex="-1">
       <section class="cover" id="home" aria-labelledby="cover-title">
         <img class="cover-scene" src="assets/canva/canva-00.jpg" alt="">
         <div class="cover-tint"></div>
@@ -127,17 +128,37 @@
         </div>
       </section>
 
-      <section class="ending" aria-labelledby="ending-title">
-        <div class="ending-reel" aria-hidden="true">
-          <img src="assets/canva/canva-30.jpg" alt="">
-          <img src="assets/canva/canva-20.jpg" alt="">
+      <section class="video-section" aria-labelledby="page-one-videos">
+        <h2 id="page-one-videos">Trip moments in motion</h2>
+        <div class="video-grid">
+          <figure class="video-card">
+            <video controls playsinline preload="metadata" poster="assets/canva/canva-00.jpg" aria-label="Trip video 1">
+              <source src="assets/canva/video-01.mp4" type="video/mp4">
+            </video>
+            <figcaption>Trip video 1</figcaption>
+          </figure>
+          <figure class="video-card">
+            <video controls playsinline preload="metadata" poster="assets/canva/canva-04.jpg" aria-label="Trip video 2">
+              <source src="assets/canva/video-02.mp4" type="video/mp4">
+            </video>
+            <figcaption>Trip video 2</figcaption>
+          </figure>
+          <figure class="video-card">
+            <video controls playsinline preload="metadata" poster="assets/canva/canva-16.jpg" aria-label="Trip video 3">
+              <source src="assets/canva/video-03.mp4" type="video/mp4">
+            </video>
+            <figcaption>Trip video 3</figcaption>
+          </figure>
         </div>
-        <h2 id="ending-title">Neha edit ilde trip end agalla</h2>
-        <button class="ending-video photo-button" type="button" aria-label="View photo from the drive home">
-          <img src="assets/canva/canva-21.jpg" alt="The view from inside the car on the drive home" loading="lazy">
-        </button>
       </section>
 
+      <nav class="page-switch" aria-label="Journal pages">
+        <span aria-current="page">Page 1 of 2</span>
+        <button type="button" data-show-page="page-2">Next page <span aria-hidden="true">→</span></button>
+      </nav>
+      </section>
+
+      <section class="journal-page" id="page-2" aria-label="Page 2 of 2" tabindex="-1" hidden>
       <section class="cover second-cover" id="journey" aria-labelledby="second-cover-title">
         <img class="cover-scene" src="assets/canva/canva-00.jpg" alt="">
         <div class="cover-tint"></div>
@@ -178,7 +199,7 @@
         </div>
       </section>
 
-      <section class="travel scene-section" id="travel-notes-again" aria-labelledby="travel-title-again">
+      <section class="travel scene-section" id="travel-notes-again" aria-labelledby="travel-title-again" hidden>
         <img class="scene-image river-image" src="assets/canva/river-landscape.jpg" alt="">
         <div class="scene-wash"></div>
         <figure class="travel-car photo">
@@ -203,7 +224,7 @@
         </figure>
       </section>
 
-      <section class="stay scene-section" id="stay-again" aria-labelledby="stay-title-again">
+      <section class="stay scene-section" id="stay-again" aria-labelledby="stay-title-again" hidden>
         <img class="scene-image stay-background" src="assets/canva/canva-11.jpg" alt="">
         <div class="scene-wash dark-wash"></div>
         <h2 class="display-title" id="stay-title-again">Stay views &amp; funnnn</h2>
@@ -276,25 +297,43 @@
         </div>
       </section>
 
+      <section class="video-section" aria-labelledby="page-two-videos">
+        <h2 id="page-two-videos">More trip moments in motion</h2>
+        <div class="video-grid">
+          <figure class="video-card">
+            <video controls playsinline preload="metadata" poster="assets/canva/canva-18.jpg" aria-label="Trip video 4">
+              <source src="assets/canva/video-04.mp4" type="video/mp4">
+            </video>
+            <figcaption>Trip video 4</figcaption>
+          </figure>
+          <figure class="video-card">
+            <video controls playsinline preload="metadata" poster="assets/canva/canva-20.jpg" aria-label="Trip video 5">
+              <source src="assets/canva/video-05.mp4" type="video/mp4">
+            </video>
+            <figcaption>Trip video 5</figcaption>
+          </figure>
+          <figure class="video-card">
+            <video controls playsinline preload="metadata" poster="assets/canva/canva-21.jpg" aria-label="Trip video 6">
+              <source src="assets/canva/video-06.mp4" type="video/mp4">
+            </video>
+            <figcaption>Trip video 6</figcaption>
+          </figure>
+        </div>
+      </section>
+
       <section class="ending second-ending" aria-labelledby="last-title">
         <div class="ending-reel" aria-hidden="true">
           <img src="assets/canva/canva-18.jpg" alt="">
           <img src="assets/canva/canva-30.jpg" alt="">
         </div>
         <h2 id="last-title">Neha edit ilde trip end agalla</h2>
-        <button class="ending-video photo-button" type="button" aria-label="View photo from the drive home">
-          <img src="assets/canva/canva-21.jpg" alt="The view from inside the car on the drive home" loading="lazy">
-        </button>
       </section>
 
-      <nav class="journal-nav" aria-label="Trip sections">
-        <a href="#home">GANGADIKAL</a>
-        <a href="#travel">Travel maathu</a>
-        <a href="#viewpoint">Viewpoint</a>
-        <a href="#stay">Stay views &amp; funnnn</a>
-        <a href="#falls">On the way falls</a>
-        <a href="#journey">Journey start josh</a>
+      <nav class="page-switch" aria-label="Journal pages">
+        <button type="button" data-show-page="page-1"><span aria-hidden="true">←</span> Previous page</button>
+        <span aria-current="page">Page 2 of 2</span>
       </nav>
+      </section>
     </main>
 
     <dialog class="lightbox" aria-label="Photo viewer">
