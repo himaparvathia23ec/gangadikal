@@ -1,6 +1,6 @@
-# Gangadikal — a Chikkamagaluru trip journal
+# Chikkamagaluru — GANGADIKAL
 
-A responsive, photo-led single-page travel journal for a July 2026 trip to Gangadikal. Built with semantic HTML, CSS, and vanilla JavaScript; no package installation or build step is required.
+A responsive photo journal recreated from the shared Canva website design. The trip photos and video poster frames are bundled from the public Canva preview under `assets/canva/`, so the page does not rely on expiring Canva media links or unrelated stock photography.
 
 ## Run locally
 
@@ -10,8 +10,6 @@ From the repository root, start a static server:
 python3 -m http.server 8000
 ```
 
-Open `http://localhost:8000`. The page includes responsive navigation and an accessible photo lightbox.
+Open `http://localhost:8000`. The collage adapts to mobile screens, and each photo can be opened in an accessible lightbox.
 
-## Photography
-
-The shared Canva design could not be accessed in this environment, so the page uses illustrative photographs served by Unsplash's image CDN. They are not represented as the group's original trip photos. Replace the image URLs and alt text in `index.html` with the original photographs if they become available.
+The sans-serif text uses Canva Sans from Canva's public font CDN; the serif headings use the closest locally available serif fallback because the public preview does not expose the selected font family names.

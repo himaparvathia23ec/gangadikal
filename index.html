@@ -3,159 +3,299 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f5f0e5">
-    <meta name="description" content="A little photo journal from a misty July trek to Gangadikal, Chikkamagaluru.">
-    <title>Gangadikal — Chikkamagaluru, July 2026</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://images.unsplash.com">
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <meta name="theme-color" content="#111111">
+    <meta name="description" content="Chikkamagaluru, Gangadikal. A photo journal of the July 22nd 2026 trip.">
+    <title>Chikkamagaluru — GANGADIKAL</title>
+    <link rel="preconnect" href="https://font-public.canva.com">
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to story</a>
-    <header class="site-header">
-      <a class="wordmark" href="#home" aria-label="Gangadikal journal, home">little<span>detours</span></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation">
-        <span></span><span></span>
-      </button>
-      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-        <a href="#story">The story</a>
-        <a href="#moments">Little moments</a>
-        <a class="nav-date" href="#end-note">22.07.26 <span aria-hidden="true">↗</span></a>
-      </nav>
-    </header>
-
-    <main id="main">
-      <section class="hero" id="home" aria-labelledby="hero-title">
-        <img class="hero-image" src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&amp;fit=crop&amp;w=2400&amp;q=85" alt="Clouds drifting across a mountain lake framed by green forest">
-        <div class="hero-shade"></div>
-        <p class="hero-kicker"><span></span> A little trip journal · Karnataka, India</p>
-        <div class="hero-title-wrap">
-          <p class="hero-place">Chikkamagaluru</p>
-          <h1 id="hero-title">GANGADIKAL</h1>
-          <p class="hero-date">July 22<sup>nd</sup>, 2026 <i></i> The hills were calling</p>
+    <a class="skip-link" href="#story">Skip to trip journal</a>
+    <main id="story">
+      <section class="cover" id="home" aria-labelledby="cover-title">
+        <img class="cover-scene" src="assets/canva/canva-00.jpg" alt="">
+        <div class="cover-tint"></div>
+        <div class="cover-copy">
+          <p class="location">
+            <svg class="location-pin" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22s7-6.3 7-13A7 7 0 1 0 5 9c0 6.7 7 13 7 13Z"/><circle cx="12" cy="9" r="2.4"/></svg>
+            Chikkamagaluru
+          </p>
+          <h1 id="cover-title">GANGADIKAL</h1>
+          <p class="date">July 22nd 2026</p>
         </div>
-        <a class="scroll-cue" href="#story"><span aria-hidden="true">↓</span> Take the scenic route</a>
-        <span class="hero-index" aria-hidden="true">01 / THE JOURNEY</span>
       </section>
 
-      <section class="story section-pad" id="story" aria-labelledby="story-title">
-        <div class="section-label"><span>01</span> Before the climb</div>
-        <div class="story-grid">
-          <div class="story-heading">
-            <p class="eyebrow">The group chat, but make it a trip</p>
-            <h2 id="story-title">Some plans are<br>too good to <em>stay plans.</em></h2>
-          </div>
-          <div class="story-note">
-            <span class="quote-mark" aria-hidden="true">“</span>
+      <section class="travel scene-section" id="travel" aria-labelledby="travel-title">
+        <img class="scene-image river-image" src="assets/canva/river-landscape.jpg" alt="">
+        <div class="scene-wash"></div>
+        <figure class="travel-car photo">
+          <button class="photo-button" type="button" aria-label="View photo: Nam beast">
+            <img src="assets/canva/canva-02.jpg" alt="The trip's white car on the winding mountain road">
+          </button>
+          <figcaption class="bold-caption">Nam beast</figcaption>
+        </figure>
+        <article class="travel-note">
+          <h2 id="travel-title">Travel maathu</h2>
+          <div class="note-paper">
             <p>Nam beast ilde ellu hogak agtha irlila and bajji ilde chali hogtha irlila.</p>
-            <p class="note-small">never ending — “kalkaligidhale”</p>
-            <p class="note-small">only playing kannada songs (agina kala songs)</p>
-            <span class="note-signoff">— travel maathu</span>
+            <p>never ending - <em>"kalkaligidhale"</em></p>
+            <p>only playing kannada songs<br><em>(agina kala songs)</em></p>
           </div>
-        </div>
-        <figure class="wide-photo">
-          <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&amp;fit=crop&amp;w=1800&amp;q=82" alt="A winding path through a lush mountain valley" loading="lazy">
-          <figcaption><span>Somewhere on the way up</span><span>Chikmagalur, Karnataka</span></figcaption>
+        </article>
+        <figure class="travel-coffee photo">
+          <figcaption class="bold-caption">coffee &amp; bajji</figcaption>
+          <button class="photo-button" type="button" aria-label="View photo: coffee and bajji">
+            <img src="assets/canva/canva-03.jpg" alt="Coffee and snacks shared at the table">
+          </button>
         </figure>
       </section>
 
-      <section class="moments section-pad" id="moments" aria-labelledby="moments-title">
-        <div class="moments-heading">
-          <div>
-            <div class="section-label"><span>02</span> The camera roll</div>
-            <h2 id="moments-title">Little moments,<br><em>big memories.</em></h2>
+      <section class="viewpoint scene-section" id="viewpoint" aria-labelledby="viewpoint-title">
+        <img class="scene-image" src="assets/canva/canva-04.jpg" alt="">
+        <div class="scene-wash blue-wash"></div>
+        <h2 class="display-title" id="viewpoint-title">Viewpoint</h2>
+        <div class="view-grid">
+          <button class="view-photo photo-button" type="button" aria-label="View photo: the group at the viewpoint">
+            <img src="assets/canva/canva-06.jpg" alt="Three friends together in the mist at the viewpoint" loading="lazy">
+          </button>
+          <button class="view-photo photo-button" type="button" aria-label="View photo: walking up the viewpoint trail">
+            <img src="assets/canva/canva-05.jpg" alt="Friends walking up a wet hillside trail" loading="lazy">
+          </button>
+          <button class="view-photo photo-button" type="button" aria-label="View photo: the whole group">
+            <img src="assets/canva/canva-07.jpg" alt="The group standing together on the hill" loading="lazy">
+          </button>
+          <button class="view-photo photo-button" type="button" aria-label="View photo: the misty trail">
+            <img src="assets/canva/canva-08.jpg" alt="Two friends looking into the fog on the trail" loading="lazy">
+          </button>
+          <button class="view-photo photo-button" type="button" aria-label="View photo: enjoying the hilltop">
+            <img src="assets/canva/canva-09.jpg" alt="A friend enjoying the wind at the viewpoint" loading="lazy">
+          </button>
+          <button class="view-photo photo-button" type="button" aria-label="View photo: friends at the viewpoint">
+            <img src="assets/canva/canva-10.jpg" alt="Friends taking in the misty mountain view" loading="lazy">
+          </button>
+        </div>
+      </section>
+
+      <section class="stay scene-section" id="stay" aria-labelledby="stay-title">
+        <img class="scene-image stay-background" src="assets/canva/canva-11.jpg" alt="">
+        <div class="scene-wash dark-wash"></div>
+        <h2 class="display-title" id="stay-title">Stay views &amp; funnnn</h2>
+        <figure class="stay-photo stay-machine photo">
+          <button class="photo-button" type="button" aria-label="View photo: Machine gun">
+            <img src="assets/canva/canva-12.jpg" alt="A friend relaxing on the veranda">
+          </button>
+          <figcaption>Machine gun</figcaption>
+        </figure>
+        <figure class="stay-photo stay-after photo">
+          <button class="photo-button" type="button" aria-label="View photo: After trek face">
+            <img src="assets/canva/canva-14.jpg" alt="The group taking a break together after the trek">
+          </button>
+          <figcaption>After trek face</figcaption>
+        </figure>
+        <figure class="stay-photo stay-memory photo">
+          <button class="photo-button" type="button" aria-label="View photo: savi savi nenapu">
+            <img src="assets/canva/canva-13.jpg" alt="Friends sharing a moment at the stay">
+          </button>
+          <figcaption>savi savi nenapu</figcaption>
+        </figure>
+        <figure class="stay-photo stay-food photo">
+          <button class="photo-button" type="button" aria-label="View photo: Olle oota n snacks">
+            <img src="assets/canva/canva-15.jpg" alt="The covered veranda at the stay">
+          </button>
+          <figcaption>Olle oota n snacks</figcaption>
+        </figure>
+      </section>
+
+      <section class="falls scene-section" id="falls" aria-labelledby="falls-title">
+        <img class="scene-image falls-background" src="assets/canva/canva-16.jpg" alt="">
+        <div class="scene-wash falls-wash"></div>
+        <h2 class="display-title" id="falls-title">On the way falls</h2>
+        <div class="falls-grid">
+          <button class="falls-photo photo-button" type="button" aria-label="View photo: friends by the falls">
+            <img src="assets/canva/canva-17.jpg" alt="The group at the waterfall" loading="lazy">
+          </button>
+          <button class="falls-photo photo-button" type="button" aria-label="View photo: monkeys on the way">
+            <img src="assets/canva/canva-18.jpg" alt="Two monkeys resting beside the road" loading="lazy">
+          </button>
+          <button class="falls-photo photo-button" type="button" aria-label="View photo: nam trek guide">
+            <img src="assets/canva/canva-19.jpg" alt="A friend standing at the waterfall" loading="lazy">
+          </button>
+          <button class="falls-photo photo-button" type="button" aria-label="View photo: waterfall stop">
+            <img src="assets/canva/canva-20.jpg" alt="A friend at the waterfall viewpoint" loading="lazy">
+          </button>
+        </div>
+      </section>
+
+      <section class="ending" aria-labelledby="ending-title">
+        <div class="ending-reel" aria-hidden="true">
+          <img src="assets/canva/canva-30.jpg" alt="">
+          <img src="assets/canva/canva-20.jpg" alt="">
+        </div>
+        <h2 id="ending-title">Neha edit ilde trip end agalla</h2>
+        <button class="ending-video photo-button" type="button" aria-label="View photo from the drive home">
+          <img src="assets/canva/canva-21.jpg" alt="The view from inside the car on the drive home" loading="lazy">
+        </button>
+      </section>
+
+      <section class="cover second-cover" id="journey" aria-labelledby="second-cover-title">
+        <img class="cover-scene" src="assets/canva/canva-00.jpg" alt="">
+        <div class="cover-tint"></div>
+        <div class="cover-copy">
+          <p class="location">
+            <svg class="location-pin" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22s7-6.3 7-13A7 7 0 1 0 5 9c0 6.7 7 13 7 13Z"/><circle cx="12" cy="9" r="2.4"/></svg>
+            Chikkamagaluru
+          </p>
+          <h2 id="second-cover-title">GANGADIKAL</h2>
+          <p class="date">July 22nd 2026</p>
+        </div>
+      </section>
+
+      <section class="journey-start scene-section" aria-labelledby="journey-title">
+        <img class="scene-image" src="assets/canva/canva-04.jpg" alt="">
+        <div class="scene-wash blue-wash"></div>
+        <h2 class="display-title" id="journey-title">Journey start josh</h2>
+        <p class="journey-stop">hotel dhurvathare stop</p>
+        <div class="journey-grid">
+          <button class="journey-photo photo-button" type="button" aria-label="View photo from the drive: the driver">
+            <img src="assets/canva/canva-23.jpg" alt="A friend smiling behind the wheel" loading="lazy">
+          </button>
+          <button class="journey-photo photo-button" type="button" aria-label="View photo from the drive: the passenger">
+            <img src="assets/canva/canva-22.jpg" alt="A friend turning around in the passenger seat" loading="lazy">
+          </button>
+          <button class="journey-photo photo-button" type="button" aria-label="View photo from the drive: the back seat">
+            <img src="assets/canva/canva-24.jpg" alt="A friend in the back seat" loading="lazy">
+          </button>
+          <button class="journey-photo photo-button" type="button" aria-label="View photo from the hotel stop">
+            <img src="assets/canva/canva-25.jpg" alt="Tea and a snack at the hotel stop" loading="lazy">
+          </button>
+          <button class="journey-photo photo-button" type="button" aria-label="View photo: snacks for the road">
+            <img src="assets/canva/canva-26.jpg" alt="A cup of sweets picked up on the way" loading="lazy">
+          </button>
+          <button class="journey-photo photo-button" type="button" aria-label="View photo from the drive: one more smile">
+            <img src="assets/canva/canva-27.jpg" alt="A friend smiling from the car" loading="lazy">
+          </button>
+        </div>
+      </section>
+
+      <section class="travel scene-section" id="travel-notes-again" aria-labelledby="travel-title-again">
+        <img class="scene-image river-image" src="assets/canva/river-landscape.jpg" alt="">
+        <div class="scene-wash"></div>
+        <figure class="travel-car photo">
+          <button class="photo-button" type="button" aria-label="View photo: Nam beast">
+            <img src="assets/canva/canva-02.jpg" alt="The trip's white car on the winding mountain road" loading="lazy">
+          </button>
+          <figcaption class="bold-caption">Nam beast</figcaption>
+        </figure>
+        <article class="travel-note">
+          <h2 id="travel-title-again">Travel maathu</h2>
+          <div class="note-paper">
+            <p>Nam beast ilde ellu hogak agtha irlila and bajji ilde chali hogtha irlila.</p>
+            <p>never ending - <em>"kalkaligidhale"</em></p>
+            <p>only playing kannada songs<br><em>(agina kala songs)</em></p>
           </div>
-          <p>A few frames from a day we’ll probably bring up every time it rains.</p>
-        </div>
+        </article>
+        <figure class="travel-coffee photo">
+          <figcaption class="bold-caption">coffee &amp; bajji</figcaption>
+          <button class="photo-button" type="button" aria-label="View photo: coffee and bajji">
+            <img src="assets/canva/canva-03.jpg" alt="Coffee and snacks shared at the table" loading="lazy">
+          </button>
+        </figure>
+      </section>
 
-        <div class="photo-grid">
-          <figure class="photo-card photo-card-tall">
-            <button class="photo-open" type="button" aria-label="Open photo: Nam beast">
-              <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&amp;fit=crop&amp;w=1100&amp;q=82" alt="Clouds drifting around a high mountain summit" loading="lazy">
-              <span class="photo-number">01</span>
+      <section class="stay scene-section" id="stay-again" aria-labelledby="stay-title-again">
+        <img class="scene-image stay-background" src="assets/canva/canva-11.jpg" alt="">
+        <div class="scene-wash dark-wash"></div>
+        <h2 class="display-title" id="stay-title-again">Stay views &amp; funnnn</h2>
+        <figure class="stay-photo stay-machine photo">
+          <button class="photo-button" type="button" aria-label="View photo: Machine gun">
+            <img src="assets/canva/canva-12.jpg" alt="A friend relaxing on the veranda" loading="lazy">
+          </button>
+          <figcaption>Machine gun</figcaption>
+        </figure>
+        <figure class="stay-photo stay-after photo">
+          <button class="photo-button" type="button" aria-label="View photo: After trek face">
+            <img src="assets/canva/canva-14.jpg" alt="The group taking a break together after the trek" loading="lazy">
+          </button>
+          <figcaption>After trek face</figcaption>
+        </figure>
+        <figure class="stay-photo stay-memory photo">
+          <button class="photo-button" type="button" aria-label="View photo: savi savi nenapu">
+            <img src="assets/canva/canva-13.jpg" alt="Friends sharing a moment at the stay" loading="lazy">
+          </button>
+          <figcaption>savi savi nenapu</figcaption>
+        </figure>
+        <figure class="stay-photo stay-food photo">
+          <button class="photo-button" type="button" aria-label="View photo: Olle oota n snacks">
+            <img src="assets/canva/canva-15.jpg" alt="The covered veranda at the stay" loading="lazy">
+          </button>
+          <figcaption>Olle oota n snacks</figcaption>
+        </figure>
+      </section>
+
+      <section class="extras scene-section" id="more-moments" aria-labelledby="more-title">
+        <img class="scene-image extras-background" src="assets/canva/canva-28.jpg" alt="">
+        <div class="scene-wash dark-wash"></div>
+        <h2 class="display-title" id="more-title">On the way falls view</h2>
+        <div class="extras-grid">
+          <figure class="extra-card extra-falls photo">
+            <button class="photo-button" type="button" aria-label="View photo: On the way falls view">
+              <img src="assets/canva/canva-31.jpg" alt="Friends together beside the falls" loading="lazy">
             </button>
-            <figcaption><span>Nam beast</span><small>Our favourite co-pilot</small></figcaption>
           </figure>
-          <figure class="photo-card photo-card-coffee">
-            <button class="photo-open" type="button" aria-label="Open photo: coffee and bajji">
-              <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&amp;fit=crop&amp;w=1100&amp;q=82" alt="Freshly brewed coffee on a cafe table" loading="lazy">
-              <span class="photo-number">02</span>
+          <figure class="extra-card extra-betta photo">
+            <button class="photo-button" type="button" aria-label="View photo: Betta mele views and fun">
+              <img src="assets/canva/canva-05.jpg" alt="The group walking up the green hill in the rain" loading="lazy">
             </button>
-            <figcaption><span>coffee &amp; bajji</span><small>Chai-time essentials</small></figcaption>
+            <figcaption>Betta mele views &amp; funnnn</figcaption>
           </figure>
-          <figure class="photo-card photo-card-view">
-            <button class="photo-open" type="button" aria-label="Open photo: Viewpoint">
-              <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&amp;fit=crop&amp;w=1200&amp;q=82" alt="A dramatic mountain ridge rising into a cloudy sky" loading="lazy">
-              <span class="photo-number">03</span>
+          <figure class="extra-card extra-rain photo">
+            <button class="photo-button" type="button" aria-label="View photo: bari male">
+              <img src="assets/canva/canva-08.jpg" alt="The hill disappearing into heavy mist" loading="lazy">
             </button>
-            <figcaption><span>Viewpoint</span><small>Worth every step</small></figcaption>
+            <figcaption>bari male</figcaption>
           </figure>
-          <figure class="photo-card photo-card-stay">
-            <button class="photo-open" type="button" aria-label="Open photo: Stay views and fun">
-              <img src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&amp;fit=crop&amp;w=1200&amp;q=82" alt="A quiet cabin surrounded by deep green forest" loading="lazy">
-              <span class="photo-number">04</span>
+          <figure class="extra-card extra-guide photo">
+            <button class="photo-button" type="button" aria-label="View photo: nam trek guide">
+              <img src="assets/canva/canva-19.jpg" alt="The trek guide at the waterfall" loading="lazy">
             </button>
-            <figcaption><span>Stay views &amp; funnnn</span><small>Checked in, checked out</small></figcaption>
+            <figcaption>nam trek guide</figcaption>
           </figure>
-          <figure class="photo-card photo-card-green">
-            <button class="photo-open" type="button" aria-label="Open photo: Machine gun">
-              <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&amp;fit=crop&amp;w=1100&amp;q=82" alt="Sunlight filtering through a dense forest" loading="lazy">
-              <span class="photo-number">05</span>
+          <figure class="extra-card extra-rain-two photo">
+            <button class="photo-button" type="button" aria-label="View photo: Innu male">
+              <img src="assets/canva/canva-09.jpg" alt="A friend standing in the wind and rain" loading="lazy">
             </button>
-            <figcaption><span>Machine gun</span><small>Inside joke, outside air</small></figcaption>
+            <figcaption>Innu male</figcaption>
           </figure>
-          <figure class="photo-card photo-card-memory">
-            <button class="photo-open" type="button" aria-label="Open photo: savi savi nenapu">
-              <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&amp;fit=crop&amp;w=1100&amp;q=82" alt="A hazy mountain landscape in soft afternoon light" loading="lazy">
-              <span class="photo-number">06</span>
+          <figure class="extra-card extra-distance photo">
+            <button class="photo-button" type="button" aria-label="View photo: Innu est dhura">
+              <img src="assets/canva/canva-29.jpg" alt="The group walking along the rain-soaked trail" loading="lazy">
             </button>
-            <figcaption><span>savi savi nenapu</span><small>Already missing this</small></figcaption>
-          </figure>
-          <figure class="photo-card photo-card-food">
-            <button class="photo-open" type="button" aria-label="Open photo: Olle oota n snacks">
-              <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=1100&amp;q=82" alt="A colourful, generous meal shared around the table" loading="lazy">
-              <span class="photo-number">07</span>
-            </button>
-            <figcaption><span>Olle oota n snacks</span><small>Fuel for the whole gang</small></figcaption>
-          </figure>
-          <figure class="photo-card photo-card-face">
-            <button class="photo-open" type="button" aria-label="Open photo: After trek face">
-              <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&amp;fit=crop&amp;w=1100&amp;q=82" alt="Golden evening light falling over a green hillside" loading="lazy">
-              <span class="photo-number">08</span>
-            </button>
-            <figcaption><span>After trek face</span><small>No further explanation</small></figcaption>
-          </figure>
-          <figure class="photo-card photo-card-falls">
-            <button class="photo-open" type="button" aria-label="Open photo: On the way falls">
-              <img src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&amp;fit=crop&amp;w=1100&amp;q=82" alt="Water tumbling down a rocky forest waterfall" loading="lazy">
-              <span class="photo-number">09</span>
-            </button>
-            <figcaption><span>On the way falls</span><small>One more stop, obviously</small></figcaption>
+            <figcaption>Innu est dhura</figcaption>
           </figure>
         </div>
       </section>
 
-      <section class="closing section-pad" id="end-note" aria-labelledby="closing-title">
-        <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&amp;fit=crop&amp;w=2200&amp;q=82" alt="A quiet green mountain landscape under a cloudy sky" loading="lazy">
-        <div class="closing-overlay"></div>
-        <div class="closing-copy">
-          <p class="eyebrow">The end of the road (for now)</p>
-          <h2 id="closing-title">Neha edit ilde<br><em>trip end agalla.</em></h2>
-          <p>Same gang, next little detour?</p>
-          <a href="#home">Back to the beginning <span aria-hidden="true">↑</span></a>
+      <section class="ending second-ending" aria-labelledby="last-title">
+        <div class="ending-reel" aria-hidden="true">
+          <img src="assets/canva/canva-18.jpg" alt="">
+          <img src="assets/canva/canva-30.jpg" alt="">
         </div>
-        <span class="closing-stamp" aria-hidden="true">GOOD TIMES<br>ARE KEEPERS</span>
+        <h2 id="last-title">Neha edit ilde trip end agalla</h2>
+        <button class="ending-video photo-button" type="button" aria-label="View photo from the drive home">
+          <img src="assets/canva/canva-21.jpg" alt="The view from inside the car on the drive home" loading="lazy">
+        </button>
       </section>
+
+      <nav class="journal-nav" aria-label="Trip sections">
+        <a href="#home">GANGADIKAL</a>
+        <a href="#travel">Travel maathu</a>
+        <a href="#viewpoint">Viewpoint</a>
+        <a href="#stay">Stay views &amp; funnnn</a>
+        <a href="#falls">On the way falls</a>
+        <a href="#journey">Journey start josh</a>
+      </nav>
     </main>
-
-    <footer class="site-footer">
-      <a class="wordmark" href="#home">little<span>detours</span></a>
-      <p>Made of memories, mist &amp; one more snack stop.</p>
-      <span>CHIKKAMAGALURU · 22 JULY 2026</span>
-    </footer>
 
     <dialog class="lightbox" aria-label="Photo viewer">
       <button class="lightbox-close" type="button" aria-label="Close photo">×</button>
