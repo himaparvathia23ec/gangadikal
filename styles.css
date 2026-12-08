@@ -69,19 +69,19 @@ button { color: inherit; }
 .photo-button:focus-visible { outline: 3px solid #fff8ed; outline-offset: 3px; }
 .inline-video { width: min(18vw, 190px); aspect-ratio: 16 / 9; margin: 12px auto 0; background: #111; object-fit: cover; }
 
-.travel { display: grid; min-height: 32vw; grid-template-columns: .9fr 1.25fr .9fr; align-items: center; gap: 4vw; padding: 24px 9vw; background: var(--paper); }
-.travel-car { width: 100%; aspect-ratio: 1 / 1; }
+.travel { display: grid; min-height: 32vw; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: center; gap: 2vw; padding: 24px 4vw; background: var(--paper); }
+.travel-car { width: 28vw; max-width: 290px; justify-self: center; aspect-ratio: 1 / 1; }
 .travel-car .photo-button { width: 100%; height: 100%; }
-.travel-car figcaption { position: absolute; right: 0; bottom: 0; left: 0; padding: 6px 10px; color: #141414; background: linear-gradient(transparent, rgba(255,255,255,.55)); font-size: 2vw; font-weight: 700; letter-spacing: -.06em; line-height: 1.1; }
-.travel-note { margin: 0; }
+.travel-car figcaption { position: absolute; right: 0; bottom: 0; left: 0; padding: 6px 10px; color: #141414; background: linear-gradient(transparent, rgba(255,255,255,.55)); font-size: 1.6vw; font-weight: 700; letter-spacing: -.06em; line-height: 1.1; }
+.travel-note { width: 22vw; max-width: 220px; justify-self: center; margin: 0; }
 .travel-note h2 { margin: 0 0 16px; font-size: 2.2vw; font-weight: 700; letter-spacing: -.06em; line-height: 1.05; }
-.note-copy { font-size: 1.25vw; line-height: 1.55; }
+.note-copy { font-size: .9vw; line-height: 1.55; }
 .note-copy p { margin: 0 0 1.25em; }
 .note-copy p:last-child { margin-bottom: 0; }
-.travel-coffee { width: 100%; }
+.travel-coffee { width: 18vw; max-width: 190px; justify-self: center; }
 .travel-coffee .photo-button { aspect-ratio: 1 / .95; }
 .travel-coffee img { object-position: 76% 88%; }
-.travel-coffee figcaption { position: absolute; top: -25px; left: 0; width: 100%; font-size: 1.8vw; font-weight: 700; text-align: center; }
+.travel-coffee figcaption { position: absolute; top: -25px; left: 0; width: 100%; font-size: 1.5vw; font-weight: 700; text-align: center; }
 .travel-video { grid-column: 1 / -1; margin-top: 0; }
 
 .stay { min-height: 61vw; padding: 34px 5vw 42px; }
@@ -91,8 +91,8 @@ button { color: inherit; }
 .stay-grid { display: grid; width: 80%; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: repeat(2, auto); gap: 16px 4vw; margin: 0 auto; }
 .stay-photo { aspect-ratio: 1 / 1.05; }
 .stay-photo:nth-child(2) { grid-column: 2; grid-row: 2; }
-.stay-photo:nth-child(3) { grid-column: 3; grid-row: 1; }
-.stay-photo:nth-child(4) { grid-column: 3; grid-row: 2; }
+.stay-caption { grid-column: 3; grid-row: 2; align-self: center; margin: 0; color: white; font-family: var(--serif); font-size: 2vw; text-align: center; text-shadow: 0 1px 5px rgba(0,0,0,.55); }
+.stay-photo:nth-child(4) { grid-column: 3; grid-row: 1; }
 .stay-photo figcaption, .falls-photo figcaption, .trek-photo figcaption { position: absolute; right: 0; bottom: 0; left: 0; padding: 6px 8px; color: white; background: linear-gradient(transparent, rgba(0,0,0,.5)); font-family: var(--serif); font-size: 1.8vw; line-height: 1.15; text-shadow: 0 1px 5px rgba(0,0,0,.55); }
 .stay-videos { display: grid; width: 80%; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 3vw; margin: 10px auto 0; }
 .stay-videos .inline-video { width: 100%; margin-top: 10px; }
