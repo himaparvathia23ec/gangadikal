@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=1024">
-    <meta name="theme-color" content="#51412b">
+    <meta name="theme-color" content="#111614">
     <meta name="description" content="Chikkamagaluru, Gangadikal. A photo and video journal of the July 22nd 2026 trip.">
     <title>Chikkamagaluru — GANGADIKAL</title>
     <link rel="preconnect" href="https://font-public.canva.com">
@@ -15,8 +15,12 @@
   </head>
   <body>
     <a class="skip-link" href="#story">Skip to trip journal</a>
-    <main id="story">
-      <header class="cover" id="home">
+    <main class="story" id="story" aria-label="Gangadikal trip journal">
+      <header class="cover canvas-layer" id="home">
+        <video class="cover-video" muted playsinline controls preload="none" poster="assets/canva/canva-00.jpg" aria-label="Misty mountain road on the way to Gangadikal">
+          <source src="assets/canva/video-01.mp4" type="video/mp4">
+        </video>
+        <div class="cover-shade" aria-hidden="true"></div>
         <p class="location">
           <svg class="location-pin" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22s7-6.3 7-13A7 7 0 1 0 5 9c0 6.7 7 13 7 13Z"/><circle cx="12" cy="9" r="2.4"/></svg>
           Chikkamagaluru
@@ -25,36 +29,38 @@
         <p class="date">July 22nd 2026</p>
       </header>
 
-      <section class="journey-start" aria-labelledby="journey-title">
-        <img class="section-background" src="assets/canva/canva-04.jpg" alt="">
+      <section class="journey canvas-layer" aria-labelledby="journey-title">
+        <img class="journey-background" src="assets/canva/canva-04.jpg" alt="">
         <h2 class="journey-title" id="journey-title">Journey start josh</h2>
-        <div class="journey-collage">
-          <button class="photo-button journey-photo" type="button" aria-label="View photo from the drive: the driver">
-            <img src="assets/canva/canva-23.jpg" alt="A friend smiling behind the wheel">
-          </button>
-          <button class="photo-button journey-photo" type="button" aria-label="View photo from the drive: the passenger">
-            <img src="assets/canva/canva-22.jpg" alt="A friend turning around in the passenger seat" loading="lazy">
-          </button>
-          <button class="photo-button journey-photo" type="button" aria-label="View photo from the drive: the back seat">
-            <img src="assets/canva/canva-24.jpg" alt="A friend in the back seat" loading="lazy">
-          </button>
-          <p class="journey-stop">hotel dhurvathare stop</p>
-          <button class="photo-button journey-photo journey-snack" type="button" aria-label="View photo: snacks for the road">
-            <img src="assets/canva/canva-26.jpg" alt="A cup of sweets picked up on the way" loading="lazy">
-          </button>
-          <button class="photo-button journey-photo journey-smile" type="button" aria-label="View photo from the drive: one more smile">
-            <img src="assets/canva/canva-27.jpg" alt="A friend smiling from the car" loading="lazy">
-          </button>
-        </div>
-        <video class="inline-video journey-video" controls playsinline preload="metadata" poster="assets/canva/canva-00.jpg" aria-label="Trip video from the journey">
-          <source src="assets/canva/video-01.mp4" type="video/mp4">
+        <button class="photo-button journey-shot journey-shot-one" type="button" aria-label="View a photo from the drive">
+          <img src="assets/canva/canva-23.jpg" alt="A friend smiling behind the wheel">
+        </button>
+        <button class="photo-button journey-shot journey-shot-two" type="button" aria-label="View another photo from the drive">
+          <img src="assets/canva/canva-22.jpg" alt="A friend turning around in the passenger seat">
+        </button>
+        <button class="photo-button journey-shot journey-shot-three" type="button" aria-label="View the back seat on the drive">
+          <img src="assets/canva/canva-24.jpg" alt="A friend in the back seat">
+        </button>
+        <p class="journey-stop">hotel dhurvathare stop</p>
+        <video class="journey-video" controls playsinline preload="metadata" poster="assets/canva/canva-25.jpg" aria-label="Video from the journey">
+          <source src="assets/canva/video-04.mp4" type="video/mp4">
         </video>
+        <button class="photo-button journey-snack" type="button" aria-label="View a snack stop photo">
+          <img src="assets/canva/canva-26.jpg" alt="A cup of sweets picked up on the way">
+        </button>
+        <button class="photo-button journey-smile" type="button" aria-label="View a photo from the car">
+          <img src="assets/canva/canva-27.jpg" alt="A friend smiling from the car">
+        </button>
       </section>
 
-      <section class="travel" id="travel" aria-labelledby="travel-title">
+      <video class="drive-film canvas-layer" autoplay muted loop playsinline poster="assets/canva/canva-04.jpg" aria-hidden="true" tabindex="-1">
+        <source src="assets/canva/video-03.mp4" type="video/mp4">
+      </video>
+
+      <section class="travel canvas-layer" id="travel" aria-labelledby="travel-title">
         <figure class="travel-car photo">
           <button class="photo-button" type="button" aria-label="View photo: Nam beast">
-            <img src="assets/canva/canva-02.jpg" alt="The trip's white car on the winding mountain road" loading="lazy">
+            <img src="assets/canva/canva-02.jpg" alt="The trip's white car on the winding mountain road">
           </button>
           <figcaption>Nam beast</figcaption>
         </figure>
@@ -68,88 +74,89 @@
         </article>
         <figure class="travel-coffee photo">
           <button class="photo-button" type="button" aria-label="View photo: coffee and bajji">
-            <img src="assets/canva/canva-03.jpg" alt="Coffee and snacks shared at the table" loading="lazy">
+            <img src="assets/canva/canva-03.jpg" alt="Coffee and snacks shared at the table">
           </button>
           <figcaption>coffee &amp; bajji</figcaption>
         </figure>
-        <video class="inline-video travel-video" controls playsinline preload="metadata" poster="assets/canva/canva-04.jpg" aria-label="Trip video from the drive">
+      </section>
+
+      <section class="stay canvas-layer" id="stay" aria-labelledby="stay-title">
+        <img class="stay-background" src="assets/canva/canva-11.jpg" alt="">
+        <h2 class="stay-title" id="stay-title">Stay views &amp; funnnn</h2>
+        <figure class="stay-machine photo">
+          <button class="photo-button" type="button" aria-label="View photo: Machine gun">
+            <img src="assets/canva/canva-12.jpg" alt="A friend relaxing on the veranda">
+          </button>
+          <figcaption>Machine gun</figcaption>
+        </figure>
+        <figure class="stay-savi photo">
+          <button class="photo-button" type="button" aria-label="View photo: savi savi nenapu">
+            <img src="assets/canva/canva-13.jpg" alt="Friends sharing a moment at the stay">
+          </button>
+          <figcaption>savi savi nenapu</figcaption>
+        </figure>
+        <figure class="stay-food photo">
+          <button class="photo-button" type="button" aria-label="View photo: Olle oota n snacks">
+            <img src="assets/canva/canva-15.jpg" alt="A quiet view from the stay">
+          </button>
+          <figcaption>Olle oota n snacks</figcaption>
+        </figure>
+        <figure class="stay-after photo">
+          <button class="photo-button" type="button" aria-label="View photo: After trek face">
+            <img src="assets/canva/canva-14.jpg" alt="Friends taking a break together after the trek">
+          </button>
+          <figcaption>After trek face</figcaption>
+        </figure>
+        <video class="stay-video" controls playsinline preload="metadata" poster="assets/canva/canva-14.jpg" aria-label="Trip video after the trek">
           <source src="assets/canva/video-02.mp4" type="video/mp4">
         </video>
       </section>
 
-      <section class="stay" id="stay" aria-labelledby="stay-title">
-        <img class="section-background stay-background" src="assets/canva/canva-11.jpg" alt="">
-        <h2 class="stay-title" id="stay-title">Stay views &amp; funnnn</h2>
-        <div class="stay-grid">
-          <figure class="stay-photo photo">
-            <button class="photo-button" type="button" aria-label="View photo: Machine gun">
-              <img src="assets/canva/canva-12.jpg" alt="A friend relaxing on the veranda" loading="lazy">
-            </button>
-            <figcaption>Machine gun</figcaption>
-          </figure>
-          <figure class="stay-photo photo">
-            <button class="photo-button" type="button" aria-label="View photo: savi savi nenapu">
-              <img src="assets/canva/canva-13.jpg" alt="Friends sharing a moment at the stay" loading="lazy">
-            </button>
-            <figcaption>savi savi nenapu</figcaption>
-          </figure>
-          <p class="stay-caption">Olle oota n snacks</p>
-          <figure class="stay-photo photo">
-            <button class="photo-button" type="button" aria-label="View photo: After trek face">
-              <img src="assets/canva/canva-14.jpg" alt="The group taking a break together after the trek" loading="lazy">
-            </button>
-            <figcaption>After trek face</figcaption>
-          </figure>
-        </div>
-        <div class="stay-videos">
-          <video class="inline-video" controls playsinline preload="metadata" poster="assets/canva/canva-18.jpg" aria-label="Trip video from the stay">
-            <source src="assets/canva/video-03.mp4" type="video/mp4">
-          </video>
-          <video class="inline-video" controls playsinline preload="metadata" poster="assets/canva/canva-20.jpg" aria-label="Trip video after the trek">
-            <source src="assets/canva/video-04.mp4" type="video/mp4">
-          </video>
-        </div>
+      <section class="falls canvas-layer" id="falls" aria-labelledby="falls-title">
+        <img class="falls-background" src="assets/canva/canva-28.jpg" alt="">
+        <h2 class="falls-title" id="falls-title">On the way falls view</h2>
+        <figure class="falls-portrait photo">
+          <button class="photo-button" type="button" aria-label="View photo: On the way falls view">
+            <img src="assets/canva/canva-19.jpg" alt="A friend standing in front of the waterfall">
+          </button>
+        </figure>
+        <figure class="falls-group photo">
+          <button class="photo-button" type="button" aria-label="View photo: friends beside the falls">
+            <img src="assets/canva/canva-17.jpg" alt="Friends together beside the falls">
+          </button>
+        </figure>
+        <video class="falls-video" controls playsinline preload="metadata" poster="assets/canva/canva-16.jpg" aria-label="Video at the falls">
+          <source src="assets/canva/video-05.mp4" type="video/mp4">
+        </video>
+        <button class="photo-button falls-friend" type="button" aria-label="View a photo at the waterfall">
+          <img src="assets/canva/canva-20.jpg" alt="A friend in a rain jacket beside the waterfall">
+        </button>
       </section>
 
-      <section class="falls" id="falls" aria-labelledby="falls-title">
-        <img class="section-background falls-background" src="assets/canva/canva-16.jpg" alt="">
-        <h2 class="falls-title" id="falls-title">On the way falls view</h2>
-        <div class="falls-grid">
-          <figure class="falls-photo photo">
-            <button class="photo-button" type="button" aria-label="View photo: On the way falls view">
-              <img src="assets/canva/canva-20.jpg" alt="A friend standing in front of the waterfall" loading="lazy">
-            </button>
-          </figure>
-          <figure class="falls-photo photo">
-            <button class="photo-button" type="button" aria-label="View photo: friends beside the falls">
-              <img src="assets/canva/canva-31.jpg" alt="Friends together beside the falls" loading="lazy">
-            </button>
-          </figure>
-        </div>
-        <video class="inline-video falls-video" controls playsinline preload="metadata" poster="assets/canva/canva-20.jpg" aria-label="Trip video at the falls">
+      <section class="trek canvas-layer" aria-labelledby="trek-title">
+        <img class="trek-background" src="assets/canva/canva-31.jpg" alt="">
+        <h2 id="trek-title">Betta mele views &amp; funnnn</h2>
+        <p class="trek-bari">bari male</p>
+        <p class="trek-guide">nam trek guide</p>
+        <p class="trek-innu">Innu est dhura</p>
+        <p class="trek-male">Innu male</p>
+        <button class="photo-button trek-memory" type="button" aria-label="View a photo from the trek">
+          <img src="assets/canva/canva-29.jpg" alt="Friends together on the rainy trek">
+        </button>
+        <video class="trek-video trek-video-one" controls playsinline preload="metadata" poster="assets/canva/canva-17.jpg" aria-label="Trek video">
+          <source src="assets/canva/video-06.mp4" type="video/mp4">
+        </video>
+        <video class="trek-video trek-video-two" controls playsinline preload="metadata" poster="assets/canva/canva-19.jpg" aria-label="Another trek video">
+          <source src="assets/canva/video-04.mp4" type="video/mp4">
+        </video>
+        <video class="trek-video trek-video-three" controls playsinline preload="metadata" poster="assets/canva/canva-20.jpg" aria-label="A final trek video">
           <source src="assets/canva/video-05.mp4" type="video/mp4">
         </video>
       </section>
 
-      <section class="trek" aria-labelledby="trek-title">
-        <img class="section-background trek-background" src="assets/canva/canva-30.jpg" alt="">
-        <h2 id="trek-title">Betta mele views &amp; funnnn</h2>
-        <div class="trek-collage">
-          <figure class="trek-photo photo">
-            <button class="photo-button" type="button" aria-label="View photo: nam trek guide">
-              <img src="assets/canva/canva-29.jpg" alt="Friends with their trek guide on the forest trail" loading="lazy">
-            </button>
-            <figcaption>nam trek guide</figcaption>
-          </figure>
-          <p>Innu est dhura</p>
-          <p>Innu male</p>
-          <p>bari male</p>
-        </div>
-      </section>
-
-      <section class="ending" aria-labelledby="ending-title">
+      <section class="ending canvas-layer" aria-labelledby="ending-title">
         <h2 id="ending-title">Neha edit ilde trip end agalla</h2>
-        <video class="inline-video ending-video" controls playsinline preload="metadata" poster="assets/canva/canva-21.jpg" aria-label="Final trip video">
+        <video class="ending-video" controls playsinline preload="metadata" poster="assets/canva/canva-21.jpg" aria-label="Final Gangadikal trip video">
           <source src="assets/canva/video-06.mp4" type="video/mp4">
         </video>
       </section>
