@@ -111,41 +111,6 @@ button { color: inherit; }
 .lightbox-caption { margin: 9px 48px 0 0; font-family: var(--serif); font-size: 17px; }
 .lightbox-close { position: absolute; z-index: 1; top: 20px; right: 20px; width: 38px; height: 38px; border: 1px solid rgba(255,255,255,.7); border-radius: 50%; color: white; background: rgba(0,0,0,.4); font-size: 26px; line-height: 1; cursor: pointer; }
 
-@media (max-width: 680px) {
-  .cover { height: 82svh; min-height: 600px; max-height: 780px; }
-  .location { top: 13%; gap: 8px; font-size: 18px; }
-  .location-pin { width: 34px; height: 34px; }
-  .cover h1 { top: 42%; padding: 0 8px; font-size: clamp(55px, 11vw, 76px); }
-  .date { top: 58%; font-size: clamp(27px, 7vw, 42px); }
-  .journey-start { padding-top: 42px; }
-  .journey-title { margin-bottom: 36px; font-size: clamp(40px, 11vw, 66px); }
-  .journey-stack { gap: 26px; }
-  .journey-stack .journey-photo { width: 84vw; height: 62vw; max-height: 360px; }
-  .journey-stop { padding: 8px 16px; font-size: 28px; }
-  .inline-video { width: min(88vw, 440px); margin-top: 38px; }
-  .travel { padding: 54px 18px; }
-  .travel-car, .travel-coffee { width: 86vw; }
-  .travel-car { aspect-ratio: 1 / 1; }
-  .travel-note { width: min(560px, 88vw); margin: 44px auto; }
-  .travel-note h2 { margin-bottom: 28px; font-size: clamp(42px, 11vw, 64px); }
-  .note-copy { font-size: 20px; line-height: 1.6; }
-  .travel-coffee .photo-button { aspect-ratio: 1 / .88; }
-  .stay { padding: 48px 5vw 58px; }
-  .stay-title { margin-bottom: 34px; font-size: clamp(37px, 9.5vw, 58px); }
-  .stay-grid { width: 90vw; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-  .stay-photo { aspect-ratio: 1 / 1.05; }
-  .stay-photo figcaption, .falls-photo figcaption { padding: 7px; font-size: 16px; }
-  .stay-videos { width: 90vw; grid-template-columns: 1fr; gap: 0; }
-  .falls { padding: 48px 5vw 58px; }
-  .falls-title { margin-bottom: 30px; font-size: clamp(36px, 9vw, 58px); }
-  .falls-grid { width: 90vw; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-  .falls-photo { aspect-ratio: 1 / 1.04; }
-  .ending { min-height: 650px; padding: 48px 6vw 64px; }
-  .ending-background { height: 38%; }
-  .ending-photo { width: 84vw; aspect-ratio: 1 / .8; }
-  .ending h2 { margin-top: 42px; font-size: clamp(38px, 10vw, 62px); }
-}
-
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
