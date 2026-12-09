@@ -162,6 +162,59 @@ video:not(.cover-video) { width: 100%; height: auto; border: .7cqw solid white; 
 .lightbox-caption { margin: 9px 48px 0 0; font-family: var(--serif); font-size: 17px; }
 .lightbox-close { position: absolute; z-index: 1; top: 20px; right: 20px; width: 38px; height: 38px; border: 1px solid rgba(255,255,255,.7); border-radius: 50%; color: white; background: rgba(0,0,0,.4); font-size: 26px; line-height: 1; cursor: pointer; }
 
+@media (max-width: 700px) {
+  .story { width: 100%; box-shadow: none; }
+  .location { top: 7cqw; font-size: 3.5cqw; }
+  .cover h1 { top: 24cqw; font-size: 8cqw; }
+  .date { top: 35cqw; font-size: 3.6cqw; }
+
+  .journey, .travel, .stay, .falls, .trek, .ending {
+    width: calc(100% - 6cqw);
+    margin-top: 3cqw;
+    border-radius: 4cqw;
+  }
+
+  .journey { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3cqw; padding: 38cqw 4cqw 5cqw; }
+  .journey-background, .journey::before { height: 34cqw; }
+  .journey-title { top: 9cqw; font-size: 7cqw; }
+  .journey-shot { grid-column: span 1; aspect-ratio: 1.2; }
+  .journey-stop { grid-column: 1 / -1; margin-top: 1cqw; font-size: 3.8cqw; }
+  .journey-video, .drive-film, .journey-snack, .journey-smile { grid-column: span 1; aspect-ratio: 1.2; }
+  .journey-video, .drive-film { aspect-ratio: 4 / 3; }
+
+  .travel { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto; gap: 3cqw; padding: 5cqw 4cqw; }
+  .travel-car, .travel-note, .travel-coffee { grid-column: 1; grid-row: auto; width: 100%; }
+  .travel-car { aspect-ratio: 1.45; }
+  .travel-note { padding: 5cqw; }
+  .travel-note h2 { font-size: 6cqw; }
+  .note-copy { font-size: 4cqw; line-height: 1.55; }
+  .travel-coffee { aspect-ratio: 1.5; }
+
+  .stay { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3cqw; padding: 5cqw 4cqw; }
+  .stay-title { grid-column: 1 / -1; grid-row: auto; margin: 0 0 1cqw; font-size: 7cqw; }
+  .stay-setting, .stay-machine, .stay-savi, .stay-food, .stay-after { grid-column: span 1; grid-row: auto; aspect-ratio: 1.08; }
+  .stay-video { grid-column: 1 / -1; grid-row: auto; aspect-ratio: 16 / 9; }
+
+  .falls { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3cqw; padding: 38cqw 4cqw 5cqw; }
+  .falls-background, .falls::before { height: 34cqw; }
+  .falls-title { top: 9cqw; font-size: 7cqw; }
+  .falls-portrait, .falls-group, .falls-friend { aspect-ratio: 1.08; }
+  .falls-video { aspect-ratio: 4 / 3; }
+
+  .trek { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3cqw; padding: 38cqw 4cqw 5cqw; }
+  .trek-background, .trek::before { height: 34cqw; }
+  .trek h2 { top: 8cqw; font-size: 7cqw; }
+  .trek p { font-size: 3.2cqw; padding: 1.1cqw .8cqw; }
+  .trek-memory, .trek-video { grid-column: span 1; aspect-ratio: 4 / 3; }
+
+  .ending { gap: 4cqw; padding: 6cqw 4cqw; }
+  .ending h2 { font-size: 7cqw; }
+  .ending-video { aspect-ratio: 16 / 9; }
+
+  .story-footer { width: calc(100% - 6cqw); gap: 2cqw; margin-top: 3cqw; padding: 3cqw 1cqw; font-size: 3cqw; }
+  .footer-links { gap: 3cqw; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
